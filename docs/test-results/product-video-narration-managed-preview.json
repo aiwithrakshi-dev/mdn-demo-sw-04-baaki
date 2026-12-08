@@ -1,0 +1,19 @@
+{
+  "intercepted": false,
+  "playback": {
+    "src": "/manus-storage/public/baaki-product-tour-narrated_3aa1ff7a.mp4",
+    "duration": 157.64,
+    "time": 1.022877,
+    "muted": false,
+    "volume": 1,
+    "audioDecodedBytes": 52144,
+    "error": null,
+    "autoplay": false,
+    "preload": "none"
+  },
+  "seek": {
+    "time": 105.28,
+    "captions": 42,
+    "error": null
+  }
+}

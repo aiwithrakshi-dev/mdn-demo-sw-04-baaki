@@ -1,0 +1,150 @@
+{
+  "duration": 157.64,
+  "width": 1600,
+  "height": 1080,
+  "originalScreenHeight": 1000,
+  "creditRailHeight": 80,
+  "audio": true,
+  "sourceRecordingAudio": false,
+  "narrationManifest": "narration-timing.json",
+  "captions": "Preserved burned-in title and explanation; optional verbatim narration VTT",
+  "recordedAt": "2026-12-04T04:40:36.335Z",
+  "chapters": [
+    {
+      "id": "overview",
+      "title": "Know what is due",
+      "caption": "Start with outstanding balances, aging and the accounts team’s next actions.",
+      "start": 0,
+      "duration": 8.08,
+      "route": "/app"
+    },
+    {
+      "id": "receivables",
+      "title": "Find the invoices that need attention",
+      "caption": "Filter by aging, review balances and open the invoice behind a due.",
+      "start": 8.08,
+      "duration": 11.4,
+      "route": "/app/receivables"
+    },
+    {
+      "id": "invoice",
+      "title": "Keep the invoice and follow-up context together",
+      "caption": "Review the receipt-style invoice, payment activity and follow-up ladder.",
+      "start": 19.48,
+      "duration": 9.16,
+      "route": "/app/invoices/inv-kaveri-0047"
+    },
+    {
+      "id": "customer",
+      "title": "See the whole customer account",
+      "caption": "Balances, invoice history, promises and risk context share one customer profile.",
+      "start": 28.64,
+      "duration": 8.2,
+      "route": "/app/customers/cust-kaveri-01"
+    },
+    {
+      "id": "sequences",
+      "title": "Set a respectful follow-up rhythm",
+      "caption": "Review the demo ladder, channel choices and fair-collection constraints.",
+      "start": 36.84,
+      "duration": 8.24,
+      "route": "/app/sequences"
+    },
+    {
+      "id": "inbox",
+      "title": "Turn customer replies into a next step",
+      "caption": "Simulate a customer promise inside the demo; no real message is sent.",
+      "start": 45.080000000000005,
+      "duration": 17.52,
+      "route": "/app/inbox"
+    },
+    {
+      "id": "promises",
+      "title": "Make commitments visible",
+      "caption": "Track upcoming, kept and broken promises in a shared queue.",
+      "start": 62.60000000000001,
+      "duration": 5.84,
+      "route": "/app/promises"
+    },
+    {
+      "id": "disputes",
+      "title": "Keep disputed dues out of the chasing loop",
+      "caption": "Review open issues and the customer context before deciding what comes next.",
+      "start": 68.44000000000001,
+      "duration": 6.12,
+      "route": "/app/disputes"
+    },
+    {
+      "id": "calls",
+      "title": "Give every conversation a record",
+      "caption": "Calls and outcomes sit beside the rest of the collection workflow.",
+      "start": 74.56000000000002,
+      "duration": 6.16,
+      "route": "/app/calls"
+    },
+    {
+      "id": "portal",
+      "title": "Let customers respond from their own statement",
+      "caption": "The portal shows only this customer’s account and accepts a payment claim.",
+      "start": 80.72000000000001,
+      "duration": 17.48,
+      "route": "/a/kaveri-demo"
+    },
+    {
+      "id": "payments",
+      "title": "A claim is not yet verified money",
+      "caption": "Customer payment claims enter the team’s review queue before ledger confirmation.",
+      "start": 98.20000000000002,
+      "duration": 7.08,
+      "route": "/app/payments"
+    },
+    {
+      "id": "reconcile",
+      "title": "Match the bank credit. Settle the invoice.",
+      "caption": "Confirming the fictional bank credit verifies the claim and updates the ledger.",
+      "start": 105.28000000000002,
+      "duration": 14.84,
+      "route": "/app/reconcile"
+    },
+    {
+      "id": "forecast",
+      "title": "Plan with a clearer view of cash",
+      "caption": "Explore the 13-week forecast and the invoices behind each week. Estimates are not guarantees.",
+      "start": 120.12000000000002,
+      "duration": 8.28,
+      "route": "/app/forecast"
+    },
+    {
+      "id": "reports",
+      "title": "Review the portfolio, not just one invoice",
+      "caption": "Aging and collections reports help the team review the current receivables picture.",
+      "start": 128.4,
+      "duration": 8.28,
+      "route": "/app/reports"
+    },
+    {
+      "id": "imports",
+      "title": "Bring account records into the workspace",
+      "caption": "The demo supports persisted row imports and simulated connector syncs.",
+      "start": 136.68,
+      "duration": 8.2,
+      "route": "/app/imports"
+    },
+    {
+      "id": "settings",
+      "title": "Keep the workspace under your team’s control",
+      "caption": "Business details, team access and collection preferences live in settings.",
+      "start": 144.88,
+      "duration": 6.88,
+      "route": "/app/settings"
+    },
+    {
+      "id": "finish",
+      "title": "Your receivables, a little more settled",
+      "caption": "Explore Baaki with sample data. No real messages, payment processing or money movement.",
+      "start": 151.76,
+      "duration": 5.88,
+      "route": "/app"
+    }
+  ]
+}

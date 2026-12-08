@@ -1,0 +1,66 @@
+{
+  "landing": {
+    "duration": 17.04,
+    "segments": [
+      {
+        "id": "landing-intro",
+        "start": 0.3,
+        "end": 4.6,
+        "text": "Baaki brings your receivables into one calm workspace.",
+        "sourceDuration": 4.16,
+        "tempo": 1,
+        "actualAudioEnd": 4.455708333333333
+      },
+      {
+        "id": "landing-features",
+        "start": 4.6,
+        "end": 12.0,
+        "text": "Review dues, plan considerate follow-ups, then explore the answers to common questions.",
+        "sourceDuration": 6.92,
+        "tempo": 1,
+        "actualAudioEnd": 11.515708333333333
+      },
+      {
+        "id": "landing-finish",
+        "start": 12.0,
+        "end": 17.04,
+        "text": "Try the sample workspace. No real messages or money movement.",
+        "sourceDuration": 4.4,
+        "tempo": 1,
+        "actualAudioEnd": 16.398375
+      }
+    ]
+  },
+  "paid": {
+    "duration": 14.16,
+    "segments": [
+      {
+        "id": "paid-review",
+        "start": 3.2,
+        "end": 9.2,
+        "text": "Review this fictional bank credit against the suggested invoice.",
+        "sourceDuration": 4.28,
+        "tempo": 1,
+        "actualAudioEnd": 7.474166666666667
+      },
+      {
+        "id": "paid-confirm",
+        "start": 9.2,
+        "end": 11.3,
+        "text": "Confirm the match.",
+        "sourceDuration": 1.68,
+        "tempo": 1,
+        "actualAudioEnd": 10.875541666666667
+      },
+      {
+        "id": "paid-result",
+        "start": 11.3,
+        "end": 14.16,
+        "text": "Verified and marked paid.",
+        "sourceDuration": 2.64,
+        "tempo": 1,
+        "actualAudioEnd": 13.938041666666667
+      }
+    ]
+  }
+}

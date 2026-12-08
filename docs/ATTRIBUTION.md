@@ -1,0 +1,11 @@
+# Developer attribution and contact
+
+Design and developed by **https://www.mydesignnexus.in/**. Brand/watermark: **mydesignnexus**. Contact us on WhatsApp: **+91 8861 241984**, through `https://wa.me/918861241984`.
+
+The attribution is visible in one shared, normal-flow footer outside the route tree, covering public marketing, sign-in/sign-up/reset/invite, customer portal, legal pages, workspace, admin and fallback pages. Developer contact is explicitly distinct from simulated product messaging. Opening WhatsApp requires the visitor's click; the app does not send a message automatically.
+
+`developer-attribution.json` is the repository-level source of attribution for code and media tooling. `client/src/lib/developer-credit.ts` contains the same exact frontend values. Comment-capable first-party code carries a non-executing attribution header; `scripts/add-developer-attribution.py` adds it idempotently while preserving shebangs, encoding declarations and all existing code/license notices. `SOURCE_ATTRIBUTION.json` lists the annotated source files and exceptions. Existing applied SQL migrations retain their hashes. Platform-managed/generated files, dependencies, binary assets, lockfiles and formats that do not permit comments are not rewritten; project-level attribution covers them without corrupting their formats or implying ownership of third-party code.
+
+All three delivered MP4 recordings and both companion short WebM recordings have a permanent `mydesignnexus` watermark, developer URL and WhatsApp number in a separate 80-pixel credit rail. No product screen or caption is cropped or covered. Main-film audio, chapter times and caption timing are unchanged; the main AAC stream is copied rather than regenerated. The two older short clips now have explanations aligned to their actual recorded actions. Source masters remain archived under the ignored `docs/recordings/raw/branding/originals/` folder for editing/provenance, not as unwatermarked delivery versions.
+
+This change adds developer attribution and media branding only. It does not relicense dependencies, claim all original product requirements are finished, send real messages, or move money. Saving is separate from publication.

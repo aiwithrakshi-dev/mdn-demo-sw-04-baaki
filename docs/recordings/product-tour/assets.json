@@ -1,0 +1,19 @@
+{
+  "video": "/manus-storage/public/baaki-product-tour-narrated-branded_016d7218.mp4",
+  "poster": "/manus-storage/public/baaki-product-tour-branded-poster_b4cbc4fe.jpg",
+  "durationSeconds": 157.64,
+  "captionTrack": "/media/baaki-product-tour-narrated.vtt",
+  "audio": true,
+  "audioCodec": "aac",
+  "audioSampleRate": 48000,
+  "audioChannels": 1,
+  "narrationLanguage": "en-IN",
+  "narrationVoice": "en-in-advisor-3",
+  "watermark": "mydesignnexus",
+  "developerCredit": "Design and developed by https://www.mydesignnexus.in/",
+  "whatsapp": "+91 8861 241984",
+  "width": 1600,
+  "height": 1080,
+  "audioStreamUnchanged": true,
+  "productAreaUncropped": true
+}

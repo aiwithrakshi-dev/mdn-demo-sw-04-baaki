@@ -1,0 +1,14 @@
+
+Running 9 tests using 1 worker
+
+  ✓  1 e2e/baaki.spec.ts:13:1 › all seven demo identities authenticate (12.0s)
+  ✓  2 e2e/baaki.spec.ts:24:1 › incorrect password and missing CSRF header are rejected (253ms)
+  ✓  3 e2e/baaki.spec.ts:37:1 › sign-in form opens a working account desk (6.9s)
+  ✓  4 e2e/baaki.spec.ts:52:5 › core routes reflow at 360px in light (16.1s)
+  ✓  5 e2e/baaki.spec.ts:52:5 › core routes reflow at 360px in dark (13.5s)
+  ✓  6 e2e/baaki.spec.ts:52:5 › core routes reflow at 1440px in light (13.7s)
+  ✓  7 e2e/baaki.spec.ts:52:5 › core routes reflow at 1440px in dark (13.8s)
+  ✓  8 e2e/baaki.spec.ts:90:1 › critical pages have no serious or critical axe violations (8.9s)
+  ✓  9 e2e/baaki.spec.ts:124:1 › portal invoices remain customer-scoped (2.3s)
+
+  9 passed (1.5m)

@@ -1,0 +1,28 @@
+{
+  "targetIntegratedLufs": -16,
+  "targetTruePeakDbtp": -2,
+  "beforeNormalization": {
+    "input_i": "-17.70",
+    "input_tp": "-2.00",
+    "input_lra": "5.10",
+    "input_thresh": "-28.37",
+    "output_i": "-16.52",
+    "output_tp": "-2.00",
+    "output_lra": "5.00",
+    "output_thresh": "-27.19",
+    "normalization_type": "dynamic",
+    "target_offset": "0.52"
+  },
+  "encodedFinal": {
+    "input_i": "-16.31",
+    "input_tp": "-1.50",
+    "input_lra": "4.90",
+    "input_thresh": "-26.97",
+    "output_i": "-16.12",
+    "output_tp": "-2.00",
+    "output_lra": "4.90",
+    "output_thresh": "-26.76",
+    "normalization_type": "dynamic",
+    "target_offset": "0.12"
+  }
+}

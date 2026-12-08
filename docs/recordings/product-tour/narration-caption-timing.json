@@ -1,0 +1,215 @@
+{
+  "source": "Measured ASR word timestamps; canonical script spelling and punctuation",
+  "cues": [
+    {
+      "start": 0.4,
+      "end": 1.2000000000000002,
+      "text": "Meet Baaki."
+    },
+    {
+      "start": 1.82,
+      "end": 5.64,
+      "text": "Start your day with outstanding dues,\naging, and the accounts team's"
+    },
+    {
+      "start": 5.64,
+      "end": 7.88,
+      "text": "next actions in one clear dashboard."
+    },
+    {
+      "start": 8.52,
+      "end": 13.299999999999999,
+      "text": "In Receivables, filter invoices by age to\nfocus on what needs attention."
+    },
+    {
+      "start": 13.92,
+      "end": 17.26,
+      "text": "Every row connects the amount due with its\ncustomer and invoice."
+    },
+    {
+      "start": 19.98,
+      "end": 24.26,
+      "text": "Open an invoice to review its balance,\npayment activity, and follow-up"
+    },
+    {
+      "start": 24.26,
+      "end": 27.3,
+      "text": "ladder, without losing the context behind\nthe number."
+    },
+    {
+      "start": 29.12,
+      "end": 34.12,
+      "text": "See balances, invoice history, promises,\nand risk context in one"
+    },
+    {
+      "start": 34.12,
+      "end": 35.08,
+      "text": "customer profile."
+    },
+    {
+      "start": 37.34,
+      "end": 41.66,
+      "text": "Review the demo's follow-up steps,\nchannels, and timing, with its"
+    },
+    {
+      "start": 41.66,
+      "end": 43.019999999999996,
+      "text": "collection guidance alongside."
+    },
+    {
+      "start": 45.5,
+      "end": 49.26,
+      "text": "In the inbox, you can read customer\nconversations and test a reply."
+    },
+    {
+      "start": 49.64,
+      "end": 51.66,
+      "text": "Here, we simulate a promise to pay."
+    },
+    {
+      "start": 51.96,
+      "end": 55.38,
+      "text": "Baaki records the message and turns that\ncommitment into a next"
+    },
+    {
+      "start": 55.38,
+      "end": 55.72,
+      "text": "step."
+    },
+    {
+      "start": 56.08,
+      "end": 57.239999999999995,
+      "text": "No real message is sent."
+    },
+    {
+      "start": 63.02,
+      "end": 66.92,
+      "text": "The promises queue makes upcoming, kept,\nand broken commitments"
+    },
+    {
+      "start": 67.08,
+      "end": 67.9,
+      "text": "easy to review."
+    },
+    {
+      "start": 68.8,
+      "end": 72.88,
+      "text": "Keep disputed dues separate, so the team\ncan review the issue before"
+    },
+    {
+      "start": 72.88,
+      "end": 73.54,
+      "text": "following up."
+    },
+    {
+      "start": 74.94,
+      "end": 79.06,
+      "text": "Call records keep conversations and\noutcomes alongside the rest"
+    },
+    {
+      "start": 79.06,
+      "end": 80.2,
+      "text": "of the collection workflow."
+    },
+    {
+      "start": 81.06,
+      "end": 84.02000000000001,
+      "text": "Customers open their own statement through\na scoped portal."
+    },
+    {
+      "start": 84.44,
+      "end": 88.78,
+      "text": "Here, a customer shares the payment\namount, date, and bank reference."
+    },
+    {
+      "start": 89.4,
+      "end": 91.4,
+      "text": "This records a claim for the accounts\nteam;"
+    },
+    {
+      "start": 91.7,
+      "end": 92.86,
+      "text": "it does not move money."
+    },
+    {
+      "start": 98.58,
+      "end": 102.36,
+      "text": "In Payments, a claim stays unverified\nuntil the team checks it"
+    },
+    {
+      "start": 102.36,
+      "end": 103.44,
+      "text": "against a bank credit."
+    },
+    {
+      "start": 105.72,
+      "end": 109.48,
+      "text": "In Reconcile, review this fictional bank\ncredit against the invoice."
+    },
+    {
+      "start": 110.06,
+      "end": 113.2,
+      "text": "Confirm the match to verify the claim and\nupdate the ledger."
+    },
+    {
+      "start": 113.76,
+      "end": 117.52000000000001,
+      "text": "The invoice reaches zero, and the Paid\nstamp closes the loop."
+    },
+    {
+      "start": 120.48,
+      "end": 124.32,
+      "text": "Explore a thirteen-week cash forecast,\nthen select a week to see"
+    },
+    {
+      "start": 124.32,
+      "end": 125.12,
+      "text": "its invoices."
+    },
+    {
+      "start": 125.52,
+      "end": 126.86,
+      "text": "Estimates are not guarantees."
+    },
+    {
+      "start": 128.82,
+      "end": 132.62,
+      "text": "Reports give the team a wider portfolio\nview, bringing aging and"
+    },
+    {
+      "start": 132.62,
+      "end": 135.24,
+      "text": "collections into a clear, reviewable\npicture."
+    },
+    {
+      "start": 137.06,
+      "end": 140.68,
+      "text": "Bring records into the workspace through\nthe demo import flow,"
+    },
+    {
+      "start": 141.06,
+      "end": 143.52,
+      "text": "or explore the simulated accounting\nconnectors."
+    },
+    {
+      "start": 145.3,
+      "end": 149.24,
+      "text": "Manage business details, payment\ninstructions, team access, and"
+    },
+    {
+      "start": 149.24,
+      "end": 151.62,
+      "text": "collection preferences from workspace\nsettings."
+    },
+    {
+      "start": 152.12,
+      "end": 153.66,
+      "text": "Try Baaki with sample data."
+    },
+    {
+      "start": 154.14,
+      "end": 157.4,
+      "text": "No real messages, payment processing, or\nmoney movement."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "Historical pre-branding narration step only. These hashes refer to archived original picture streams, not the branded files now using the legacy download names.",
+  "method": "SHA-256 of demuxed H.264 elementary streams",
+  "unchanged": true,
+  "sha256": {
+    "../raw/branding/originals/baaki-product-tour.mp4": "b7b9549a6847693b1261b5dcebf9fe111ace5c506666389034ae2b443ddf6888",
+    "../raw/branding/originals/baaki-product-tour-narrated.mp4": "b7b9549a6847693b1261b5dcebf9fe111ace5c506666389034ae2b443ddf6888"
+  },
+  "currentBrandedExport": {
+    "file": "baaki-product-tour-narrated-branded.mp4",
+    "legacyBrandedAliases": ["baaki-product-tour.mp4", "baaki-product-tour-narrated.mp4"],
+    "videoReencodedForCreditRail": true,
+    "originalScreenAreaUncropped": true,
+    "narrationAudioCopiedUnchanged": true,
+    "audioIntegrityEvidence": "../branding-manifest.json",
+    "width": 1600,
+    "height": 1080,
+    "creditRailHeight": 80
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "runAt": "2026-12-03T12:29:52.992Z",
+  "results": [
+    {
+      "name": "Owner login",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Portal and copy-only payment details",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Portal refuses another customer PDF",
+      "pass": true,
+      "detail": 404
+    },
+    {
+      "name": "Portal invoice PDF",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Portal payment claim accepted",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Claim appears in payment queue",
+      "pass": true
+    },
+    {
+      "name": "Bank credit import",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Bank credit verification",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Ledger reduces by allocated amount",
+      "pass": true,
+      "detail": {
+        "beforeTotal": 10043940,
+        "afterTotal": 9943940,
+        "amount": 100000
+      }
+    },
+    {
+      "name": "Claim reused, not double counted",
+      "pass": true
+    },
+    {
+      "name": "Duplicate confirmation rejected",
+      "pass": true,
+      "detail": 404
+    },
+    {
+      "name": "Cross-tenant invoice refused",
+      "pass": true,
+      "detail": 404
+    },
+    {
+      "name": "Collector cannot verify",
+      "pass": true,
+      "detail": 403
+    },
+    {
+      "name": "Collector sees only 18 assigned customers",
+      "pass": true,
+      "detail": 18
+    }
+  ]
+}

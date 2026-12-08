@@ -1,0 +1,105 @@
+/* Design and developed by https://www.mydesignnexus.in/ | mydesignnexus | WhatsApp: +91 8861 241984 */
+.developer-credit-route {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.developer-credit-route > .developer-credit {
+  margin-top: auto;
+}
+
+.developer-credit {
+  width: 100%;
+  border-top: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink-2);
+}
+
+.developer-credit__inner {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s6);
+  padding: var(--s6) var(--s8);
+}
+
+.developer-credit__copy {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s1);
+  font-size: var(--text-label);
+  line-height: 1.5;
+}
+
+.developer-credit__link {
+  display: inline-flex;
+  min-height: calc(var(--s10) + var(--s1));
+  align-items: center;
+  color: var(--accent);
+  font-size: var(--text-label);
+  font-weight: 600;
+  line-height: 1.35;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: var(--s1);
+  transition:
+    color 0.12s,
+    opacity 0.12s;
+}
+
+.developer-credit__link:hover {
+  color: var(--ink);
+}
+
+.developer-credit__link:active {
+  opacity: 0.78;
+}
+
+.developer-credit__link--website {
+  overflow-wrap: anywhere;
+}
+
+.developer-credit__link--whatsapp {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--s1) var(--s2);
+  text-align: right;
+}
+
+.developer-credit__watermark {
+  color: var(--ink-2);
+  font-size: var(--text-label);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: lowercase;
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .developer-credit__inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: var(--s3);
+    padding: var(--s5) var(--s4);
+  }
+
+  .developer-credit__copy {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .developer-credit__link--whatsapp {
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .developer-credit-route:has(.app-shell) .developer-credit__inner {
+    padding-bottom: calc(
+      var(--s5) + var(--s10) + var(--s6) + env(safe-area-inset-bottom, 0px)
+    );
+  }
+}

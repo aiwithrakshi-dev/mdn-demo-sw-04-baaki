@@ -1,0 +1,160 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Baaki \u2014 polite follow-ups, clearer cash flow"
+    },
+    {
+      "path": "/welcome",
+      "title": "Welcome"
+    },
+    {
+      "path": "/login",
+      "title": "Login"
+    },
+    {
+      "path": "/signup",
+      "title": "Signup"
+    },
+    {
+      "path": "/forgot-password",
+      "title": "Forgot password"
+    },
+    {
+      "path": "/reset-password/:token",
+      "title": ":token"
+    },
+    {
+      "path": "/a/:token",
+      "title": ":token"
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy"
+    },
+    {
+      "path": "/terms",
+      "title": "Terms"
+    },
+    {
+      "path": "/app",
+      "title": "App"
+    },
+    {
+      "path": "/app/onboarding",
+      "title": "Onboarding"
+    },
+    {
+      "path": "/app/receivables",
+      "title": "Receivables"
+    },
+    {
+      "path": "/app/invoices/:id",
+      "title": ":id"
+    },
+    {
+      "path": "/app/customers",
+      "title": "Customers"
+    },
+    {
+      "path": "/app/customers/:id",
+      "title": ":id"
+    },
+    {
+      "path": "/app/inbox",
+      "title": "Inbox"
+    },
+    {
+      "path": "/app/inbox/:id",
+      "title": ":id"
+    },
+    {
+      "path": "/app/calls",
+      "title": "Calls"
+    },
+    {
+      "path": "/app/calls/:id",
+      "title": ":id"
+    },
+    {
+      "path": "/app/promises",
+      "title": "Promises"
+    },
+    {
+      "path": "/app/disputes",
+      "title": "Disputes"
+    },
+    {
+      "path": "/app/payments",
+      "title": "Payments"
+    },
+    {
+      "path": "/app/reconcile",
+      "title": "Reconcile"
+    },
+    {
+      "path": "/app/forecast",
+      "title": "Forecast"
+    },
+    {
+      "path": "/app/sequences",
+      "title": "Sequences"
+    },
+    {
+      "path": "/app/sequences/:id",
+      "title": ":id"
+    },
+    {
+      "path": "/app/imports",
+      "title": "Imports"
+    },
+    {
+      "path": "/app/reports",
+      "title": "Reports"
+    },
+    {
+      "path": "/app/activity",
+      "title": "Activity"
+    },
+    {
+      "path": "/app/design-system",
+      "title": "Design system"
+    },
+    {
+      "path": "/app/settings",
+      "title": "Settings"
+    },
+    {
+      "path": "/app/settings/business",
+      "title": "Business"
+    },
+    {
+      "path": "/app/settings/data",
+      "title": "Data"
+    },
+    {
+      "path": "/app/settings/account",
+      "title": "Account"
+    },
+    {
+      "path": "/admin",
+      "title": "Admin"
+    },
+    {
+      "path": "/admin/organizations",
+      "title": "Organizations"
+    },
+    {
+      "path": "/admin/users",
+      "title": "Users"
+    },
+    {
+      "path": "/admin/system",
+      "title": "System"
+    },
+    {
+      "path": "/invite/:token",
+      "title": "Accept invitation"
+    }
+  ]
+}

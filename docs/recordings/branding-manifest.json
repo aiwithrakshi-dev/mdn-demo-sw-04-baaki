@@ -1,0 +1,48 @@
+{
+  "attribution": {
+    "credit": "Design and developed by https://www.mydesignnexus.in/",
+    "brand": "mydesignnexus",
+    "website": "https://www.mydesignnexus.in/",
+    "contactLabel": "Contact us on WhatsApp",
+    "whatsappDisplay": "+91 8861 241984",
+    "whatsappUrl": "https://wa.me/918861241984",
+    "scope": "Project developer attribution; does not replace existing third-party licenses, imply ownership of dependencies, or enable product messaging."
+  },
+  "creditRailHeight": 80,
+  "films": [
+    {
+      "id": "tour",
+      "file": "product-tour/baaki-product-tour-narrated-branded.mp4",
+      "duration": 157.64,
+      "width": 1600,
+      "height": 1080,
+      "audio": true,
+      "voiceDelay": 0,
+      "sourceArchive": "docs/recordings/raw/branding/originals/tour.mp4",
+      "sourceAudioSha256": "c45d23273fa03a2c1b092a407f0702b94fa8f0833c18540001b31f1360ad36d1",
+      "finalAudioSha256": "c45d23273fa03a2c1b092a407f0702b94fa8f0833c18540001b31f1360ad36d1"
+    },
+    {
+      "id": "landing",
+      "file": "landing-scroll.mp4",
+      "duration": 17.04,
+      "width": 1440,
+      "height": 980,
+      "audio": true,
+      "voiceDelay": 0.0,
+      "sourceArchive": "docs/recordings/raw/branding/originals/landing.mp4",
+      "webm": "landing-scroll.webm"
+    },
+    {
+      "id": "paid",
+      "file": "paid-moment.mp4",
+      "duration": 14.16,
+      "width": 1440,
+      "height": 1040,
+      "audio": true,
+      "voiceDelay": 0.0,
+      "sourceArchive": "docs/recordings/raw/branding/originals/paid.mp4",
+      "webm": "paid-moment.webm"
+    }
+  ]
+}

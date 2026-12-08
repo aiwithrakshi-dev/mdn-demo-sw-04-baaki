@@ -1,0 +1,17 @@
+{
+  "recordedAt": "2026-12-03T12:35:03.477Z",
+  "originalCaptureMode": "Unaltered browser capture, silent",
+  "mode": "Original screen/action timing preserved; explanatory narration and 80px Design Nexus credit rail added to delivered MP4/WebM exports",
+  "audio": true,
+  "watermark": "mydesignnexus",
+  "brandingManifest": "branding-manifest.json",
+  "shortNarrationTiming": "short-narration-timing.json",
+  "landing": "Current implemented scroll; full pinned 3D narrative remains incomplete",
+  "confirmation": {
+    "reference": "DEMO-RECORDING-1796301286018",
+    "invoice": "KAT-00273",
+    "amountPaise": 860860,
+    "expected": "Paid stamp and verified payment",
+    "database": "Fictional Kaveri demo bank credit"
+  }
+}

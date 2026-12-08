@@ -1,0 +1,9 @@
+
+Running 4 tests using 1 worker
+
+  ✓  1 e2e/developer-credit.spec.ts:5:1 › developer credit and WhatsApp contact are available across route families (7.0s)
+  ✓  2 e2e/developer-credit.spec.ts:44:1 › developer contact wraps safely at 360px and keeps accessible tap targets (4.2s)
+  ✓  3 e2e/product-video.spec.ts:10:1 › product film is immediately after the hero and plays and seeks (6.5s)
+  ✓  4 e2e/product-video.spec.ts:117:1 › product video reflows on a 360px phone (3.4s)
+
+  4 passed (22.7s)
